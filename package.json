@@ -2,6 +2,11 @@
   "name": "my-aircode-app",
   "version": "0.0.0",
   "private": true,
+  "pnpm": {
+    "overrides": {
+      "@koa/cors": ">=5.0.0"
+    }
+  },
   "scripts": {
     "start": "cross-env AC_FAAS_ROOT=functions AC_PORT=3000 run-aircode --init",
     "deploy": "cross-env AC_FAAS_ROOT=functions deploy-aircode",

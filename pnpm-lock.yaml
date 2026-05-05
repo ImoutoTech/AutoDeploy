@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@koa/cors': '>=5.0.0'
+
 importers:
 
   .:
@@ -168,8 +171,8 @@ packages:
   '@hapi/bourne@3.0.0':
     resolution: {integrity: sha512-Waj1cwPXJDucOib4a3bAISsKJVb15MKi9IvmTI/7ssVEm6sywXGjVJDhl6/umt1pK1ZS7PacXU3A1PmFKHEZ2w==}
 
-  '@koa/cors@4.0.0':
-    resolution: {integrity: sha512-Y4RrbvGTlAaa04DBoPBWJqDR5gPj32OOz827ULXfgB1F7piD1MB/zwn8JR2LAnvdILhxUbXbkXGWuNVsFuVFCQ==}
+  '@koa/cors@5.0.0':
+    resolution: {integrity: sha512-x/iUDjcS90W69PryLDIMgFyV21YLTnG9zOpPXS7Bkt2b8AsY3zZsIpOLBkYr9fBcF3HbkKaER5hOBZLfpLgYNw==}
     engines: {node: '>= 14.0.0'}
 
   '@noble/hashes@1.8.0':
@@ -827,7 +830,7 @@ snapshots:
 
   '@aircodelabs/hydrogen@0.7.0':
     dependencies:
-      '@koa/cors': 4.0.0
+      '@koa/cors': 5.0.0
       chokidar: 3.6.0
       consola: 3.4.2
       cookie: 0.5.0
@@ -913,7 +916,7 @@ snapshots:
 
   '@hapi/bourne@3.0.0': {}
 
-  '@koa/cors@4.0.0':
+  '@koa/cors@5.0.0':
     dependencies:
       vary: 1.1.2
 
